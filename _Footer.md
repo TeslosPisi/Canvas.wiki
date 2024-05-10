@@ -1,0 +1,1 @@
+$\forall a,b\in \mathbb{R} \quad \exists c \in \mathbb{R} \quad s.t. \quad a^2+b^2=c^2$
